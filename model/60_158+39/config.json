@@ -1,0 +1,20 @@
+{
+    "sequence_length": 60,
+    "d_model": 128,
+    "nhead": 4,
+    "num_layers": 2,
+    "dim_feedforward": 512,
+    "batch_size": 1,
+    "num_epochs": 50,
+    "learning_rate": 2e-05,
+    "max_epochs": 100,
+    "patience": 20,
+    "dropout": 0.3,
+    "feature_num": "158+39",
+    "max_grad_norm": 5.0,
+    "pairwise_weight": 1,
+    "base_weight": 1.0,
+    "top5_weight": 2.0,
+    "output_dir": "./model/60_158+39",
+    "data_path": "./data"
+}

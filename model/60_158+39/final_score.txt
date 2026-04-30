@@ -1,0 +1,1 @@
+Best epoch: 46\nBest final_score: 0.117492\n

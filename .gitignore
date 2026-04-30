@@ -1,0 +1,22 @@
+# Python-generated files
+# 禁止上传镜像大包
+*.tar
+*.tar.gz
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+.DS_Store
+
+.vscode
+
+*.zip
+
+*.tar
